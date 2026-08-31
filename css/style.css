@@ -1,0 +1,340 @@
+/* Tipografias */
+.font-instrument { font-family: 'Instrument Serif', serif; }
+.font-space { font-family: 'Space Mono', monospace; }
+.font-work { font-family: 'Work Sans', sans-serif; }
+
+/* Colores de Marca */
+.bg-espresso { background-color: #2C1E16; }
+.text-espresso { color: #2C1E16; }
+
+.bg-ocre { background-color: #D48C45; }
+.text-ocre { color: #D48C45; }
+
+.bg-verde { background-color: #3B5249; }
+.text-verde { color: #3B5249; }
+
+.bg-hueso { background-color: #F5EFE6; }
+
+/* Navbar */
+.navbar-brand.brand-raiz {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+    margin-right: 2rem;
+    padding-top: 0.15rem;
+    padding-bottom: 0.15rem;
+}
+
+.brand-raiz .brand-name {
+    font-size: 1.9rem;
+    letter-spacing: 0.04em;
+    line-height: 1;
+}
+
+.brand-raiz .brand-tag {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.6rem;
+    text-transform: uppercase;
+    letter-spacing: 0.32em;
+    color: #D48C45;
+    margin-top: 0.2rem;
+    line-height: 1;
+}
+
+.nav-sections .nav-link {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 0.5rem 0.65rem;
+    color: rgba(255, 255, 255, 0.75);
+    border-radius: 0.375rem;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.nav-sections .nav-link:hover,
+.nav-sections .nav-link.active {
+    color: #FFFFFF;
+    background-color: rgba(212, 140, 69, 0.18);
+}
+
+/* Mascota Raíz */
+.hero-mascota {
+    width: 100%;
+    max-height: none;
+    min-height: 420px;
+    object-fit: contain;
+    filter: drop-shadow(0 30px 40px rgba(44, 30, 22, 0.35));
+    transform: scale(1.9) translate(-20px, calc(58% - 128px));
+    transform-origin: center bottom;
+    display: block;
+}
+
+.mascota-section {
+    width: 100%;
+    max-height: none;
+    min-height: 382px;
+    object-fit: contain;
+    margin-left: 95px;
+    filter: drop-shadow(0 30px 40px rgba(44, 30, 22, 0.45));
+    transition: transform 0.35s ease, filter 0.35s ease;
+    cursor: pointer;
+    transform: scale(1.6);
+}
+
+.mascota-section:hover {
+    transform: scale(1.68);
+    filter: drop-shadow(0 40px 55px rgba(44, 30, 22, 0.55));
+}
+
+.mascota-tag {
+    background: rgba(212, 140, 69, 0.18);
+    color: #D48C45;
+    border: 1px solid rgba(212, 140, 69, 0.6);
+    font-family: 'Space Mono', monospace;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 0.5rem 1.1rem;
+    font-weight: 400;
+}
+
+
+body {
+    font-family: 'Work Sans', sans-serif;
+    color: #333;
+}
+
+.letter-spacing {
+    letter-spacing: 0.15em;
+}
+
+.text-light-85 {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.hero {
+    background: #F5EFE6;
+    overflow: hidden;
+    position: relative;
+}
+
+.hero-logo {
+    width: 100%;
+    max-height: 520px;
+    object-fit: contain;
+    image-rendering: auto;
+    -webkit-font-smoothing: antialiased;
+}
+
+.hero-coffee-frame {
+    position: relative;
+    border-radius: 1.25rem;
+    overflow: hidden;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.hero-coffee {
+    width: 100%;
+    height: 100%;
+    min-height: 380px;
+    max-height: 460px;
+    object-fit: cover;
+    display: block;
+}
+
+.hero-coffee-caption {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 1.25rem 1.5rem;
+    background: linear-gradient(to top, rgba(44, 30, 22, 0.9), rgba(44, 30, 22, 0));
+}
+
+.logotipo-demo {
+    font-size: clamp(4rem, 12vw, 8rem);
+    line-height: 1;
+    display: inline-block;
+}
+
+.card-badge {
+    display: inline-block;
+    padding: 0.35rem 0.85rem;
+    border-radius: 999px;
+}
+
+.app-img {
+    height: 190px;
+    object-fit: cover;
+}
+
+.color-box {
+    min-height: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    transition: transform 0.2s ease;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.imagotipo-simbolo {
+    width: 280px;
+    height: 280px;
+    border-radius: 999px;
+    background: radial-gradient(circle at 35% 30%, #D48C45 0%, #2C1E16 80%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+    overflow: hidden;
+}
+
+.imagotipo-simbolo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.mision-card {
+    position: relative;
+    background: #FFFFFF;
+    border: 1px solid rgba(44, 30, 22, 0.12);
+    box-shadow: 0 10px 30px -12px rgba(44, 30, 22, 0.25);
+    overflow: hidden;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.mision-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 40px -12px rgba(44, 30, 22, 0.35);
+}
+
+.card-top-bar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+}
+
+.card-icon {
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Space Mono', monospace;
+    font-size: 0.95rem;
+    font-weight: 700;
+}
+
+.sketch-area {
+    position: relative;
+    background: #F5EFE6;
+    border-radius: 0.75rem;
+    padding: 2.5rem 1.5rem;
+    min-height: 170px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image:
+        linear-gradient(rgba(44,30,22,0.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(44,30,22,0.06) 1px, transparent 1px);
+    background-size: 18px 18px;
+}
+
+.sketch-logo {
+    font-size: 2.6rem;
+    color: transparent;
+    -webkit-text-stroke: 1.2px #2C1E16;
+    position: relative;
+    z-index: 2;
+}
+
+.sketch-rect {
+    position: absolute;
+    inset: 14px;
+    border: 2px dashed rgba(212, 140, 69, 0.9);
+    border-radius: 10px;
+    transform: rotate(-0.6deg);
+}
+
+.sketch-rect::before,
+.sketch-rect::after {
+    content: "";
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    border: 2px solid #D48C45;
+}
+
+.sketch-rect::before {
+    top: -4px;
+    left: -4px;
+    border-right: 0;
+    border-bottom: 0;
+}
+
+.sketch-rect::after {
+    bottom: -4px;
+    right: -4px;
+    border-left: 0;
+    border-top: 0;
+}
+
+.sketch-dim {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.65rem;
+    color: #D48C45;
+    position: absolute;
+    z-index: 3;
+    white-space: nowrap;
+}
+
+.sketch-dim-h {
+    bottom: -4px;
+    right: 8px;
+}
+
+.sketch-dim-v {
+    top: 50%;
+    left: -18px;
+    transform: rotate(-90deg);
+    transform-origin: center;
+}
+
+.color-box:hover {
+    transform: translateY(-5px);
+}
+
+.border-dashed {
+    border-style: dashed !important;
+    border-color: #ccc !important;
+}
+
+/* Efectos Scroll */
+section {
+    scroll-margin-top: 80px;
+}
+
+/* Footer */
+footer a {
+    transition: color 0.25s ease;
+}
+
+footer a:hover {
+    color: #D48C45;
+}
+
+/* Ocultar barras de desplazamiento (mantener scroll funcional) */
+html {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+    display: none;
+}
